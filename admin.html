@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-FARMING - Admin Portal Login</title>
+    <!-- Boxicons for Modern Visual Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Premium Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Frosted Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bxs-leaf'></i> E-FARM<span>ING</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="marketplace.html">MARKETPLACE</a>
+                <a href="buyers.html">BUYERS</a>
+                <a href="seller.html">SELLER</a>
+                <a href="admin.html" class="active">ADMIN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <a href="marketplace.html" class="btn-nav-action">Browse Crops</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Glassmorphic Login Section -->
+    <section class="form-section">
+        <div class="glass-form-wrapper animated-fade-in">
+            <div class="form-title">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class='bx bx-shield-quarter'></i></div>
+                <h2>Admin Login</h2>
+                <p>Access the administrative metrics, logs, and system registries.</p>
+            </div>
+            
+            <form id="admin-login-form">
+                <!-- Username Input -->
+                <div class="form-group">
+                    <label for="username">Administrator Username</label>
+                    <div class="input-with-icon">
+                        <i class='bx bxs-user-circle'></i>
+                        <input type="text" id="username" class="input-field" placeholder="Enter admin username" required>
+                    </div>
+                </div>
+
+                <!-- Password Input -->
+                <div class="form-group">
+                    <label for="password">Security Password</label>
+                    <div class="input-with-icon">
+                        <i class='bx bxs-lock-alt'></i>
+                        <input type="password" id="password" class="input-field" placeholder="Enter admin password" required>
+                    </div>
+                </div>
+
+                <!-- Remember / Forgot options -->
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" style="width: auto; margin-bottom: 0;"> Remember session
+                    </label>
+                    <a href="#">Forgot security key?</a>
+                </div>
+
+                <!-- Submit Login Button -->
+                <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--border-radius-md);"><i class='bx bx-log-in-circle'></i> Access Dashboard</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 25px; font-size: 0.85rem; color: var(--text-muted-dark);">
+                Unauthorized access is strictly monitored.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class='bx bxs-leaf'></i> E-FARM<span>ING</span></h3>
+                <p>The premium online agricultural trade network connecting local, sustainable farming directly with modern commercial marketplaces.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="marketplace.html">Browse Marketplace</a></li>
+                    <li><a href="buyers.html">Buyers Directory</a></li>
+                    <li><a href="seller.html">Farmer Seller Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Contacts</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Rythu Bazar Road, Vizag AP</li>
+                    <li><i class='bx bxs-phone'></i> +91 891 917 6353</li>
+                    <li><i class='bx bxs-envelope'></i> support@e-farming.org</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 E-FARMING Corporation. Designed with premium visual excellence.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Interactivity Controller -->
+    <script src="js/main.js"></script>
+</body>
+</html>

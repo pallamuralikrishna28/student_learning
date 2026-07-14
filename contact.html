@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-FARMING - Contact Us</title>
+    <!-- Boxicons for Modern Visual Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Premium Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Frosted Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bxs-leaf'></i> E-FARM<span>ING</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="marketplace.html">MARKETPLACE</a>
+                <a href="buyers.html">BUYERS</a>
+                <a href="seller.html">SELLER</a>
+                <a href="admin.html">ADMIN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html" class="active">CONTACT</a>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <a href="marketplace.html" class="btn-nav-action">Browse Crops</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="hero" style="min-height: 35vh; padding: 60px 30px;">
+        <div class="hero-content animated-fade-in" style="max-width: 800px; text-align: left; margin: 0;">
+            <span class="hero-badge"><i class='bx bx-envelope'></i> Helpdesk Support</span>
+            <h1 style="font-size: 2.6rem; margin-bottom: 8px;">Contact <span>Our Team</span></h1>
+            <p style="margin-bottom: 0;">Have inquiries, logistical requests, or feedback? Send our administrators a message and we'll reply shortly.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info Grid -->
+    <main class="section-container" style="padding-top: 40px; padding-bottom: 80px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start;" class="animated-fade-in">
+            
+            <!-- Contact Info Panel -->
+            <div class="card" style="padding: 40px;">
+                <h3 style="margin-bottom: 20px; font-size: 1.4rem;"><i class='bx bx-map-pin' style="color: var(--primary);"></i> Main Headquarters</h3>
+                <p style="margin-bottom: 30px;">Stop by our cooperative central hubs, or reach us via official telephone lines.</p>
+                
+                <div style="display: flex; flex-direction: column; gap: 20px;">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="card-icon" style="width: 45px; height: 45px; margin-bottom: 0; font-size: 1.2rem;"><i class='bx bxs-map'></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;">Location</strong>
+                            <span style="font-size: 0.9rem; color: var(--text-muted-dark);">Rythu Bazar Road, Vizag City, Andhra Pradesh</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="card-icon" style="width: 45px; height: 45px; margin-bottom: 0; font-size: 1.2rem; background: rgba(245,158,11,0.15); color: var(--secondary);"><i class='bx bxs-phone'></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;">Phone Hotline</strong>
+                            <span style="font-size: 0.9rem; color: var(--text-muted-dark);">+91 891 917 6353 / +91 934 044 3441</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div class="card-icon" style="width: 45px; height: 45px; margin-bottom: 0; font-size: 1.2rem;"><i class='bx bxs-envelope'></i></div>
+                        <div>
+                            <strong style="display: block; font-size: 0.95rem;">E-Mail Helpdesk</strong>
+                            <span style="font-size: 0.9rem; color: var(--text-muted-dark);">support@e-farming.org</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Glassmorphic Inquiry Form -->
+            <div class="glass-form-wrapper" style="max-width: 100%; padding: 40px; border-radius: var(--border-radius-lg);">
+                <h3 style="margin-bottom: 10px; font-size: 1.4rem;">Send An Inquiry</h3>
+                <p style="color: var(--text-muted-dark); font-size: 0.9rem; margin-bottom: 25px;">Fill out the details below to initiate support contact.</p>
+                
+                <form id="contact-form">
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="contact-name">Full Name</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-user'></i>
+                            <input type="text" id="contact-name" class="input-field" placeholder="Enter your full name" required>
+                        </div>
+                    </div>
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-envelope'></i>
+                            <input type="email" id="contact-email" class="input-field" placeholder="Enter email for reply" required>
+                        </div>
+                    </div>
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="contact-msg">Your Message</label>
+                        <textarea id="contact-msg" class="input-field" style="padding-left: 20px; font-family: inherit; min-height: 120px; resize: vertical;" placeholder="Type your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--border-radius-md);"><i class='bx bx-mail-send'></i> Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class='bx bxs-leaf'></i> E-FARM<span>ING</span></h3>
+                <p>The premium online agricultural trade network connecting local, sustainable farming directly with modern commercial marketplaces.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="marketplace.html">Browse Marketplace</a></li>
+                    <li><a href="buyers.html">Buyers Directory</a></li>
+                    <li><a href="seller.html">Farmer Seller Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Contacts</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Rythu Bazar Road, Vizag AP</li>
+                    <li><i class='bx bxs-phone'></i> +91 891 917 6353</li>
+                    <li><i class='bx bxs-envelope'></i> support@e-farming.org</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 E-FARMING Corporation. Designed with premium visual excellence.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Interactivity Controller -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-FARMING - Admin Analytics Dashboard</title>
+    <!-- Boxicons for Modern Visual Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Premium Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Frosted Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bxs-leaf'></i> E-FARM<span>ING</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="marketplace.html">MARKETPLACE</a>
+                <a href="buyers.html">BUYERS</a>
+                <a href="seller.html">SELLER</a>
+                <a href="admin.html" class="active">ADMIN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <a href="admin.html" class="btn-nav-action" style="background: var(--accent-red) !important;"><i class='bx bx-log-out'></i> Log out</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="hero" style="min-height: 35vh; padding: 50px 30px;">
+        <div class="hero-content animated-fade-in" style="max-width: 1000px; text-align: left; margin: 0;">
+            <span class="hero-badge" style="background: rgba(245, 158, 11, 0.15); color: var(--secondary);"><i class='bx bx-lock-alt'></i> Secure Session</span>
+            <h1 style="font-size: 2.6rem; margin-bottom: 8px;">Admin <span>Dashboard</span></h1>
+            <p style="margin-bottom: 0; max-width: 800px;">Review platform stats, browse system catalogs, and monitor listed inventory metrics in real-time.</p>
+        </div>
+    </section>
+
+    <!-- Dashboard Core Content -->
+    <main class="section-container" style="padding-top: 45px;">
+        
+        <!-- Summary Stats Row -->
+        <div class="dashboard-grid animated-fade-in">
+            <!-- Stat 1 -->
+            <div class="stats-card">
+                <div class="stats-content">
+                    <h4>Market Catalog Items</h4>
+                    <div id="stat-products" class="stats-value">0</div>
+                </div>
+                <div class="stats-icon"><i class='bx bx-package'></i></div>
+            </div>
+            <!-- Stat 2 -->
+            <div class="stats-card">
+                <div class="stats-content">
+                    <h4>Registered Buyers</h4>
+                    <div id="stat-buyers" class="stats-value">0</div>
+                </div>
+                <div class="stats-icon"><i class='bx bx-group'></i></div>
+            </div>
+            <!-- Stat 3 -->
+            <div class="stats-card">
+                <div class="stats-content">
+                    <h4>Estimated Valuation</h4>
+                    <div id="stat-revenue" class="stats-value">$0.00</div>
+                </div>
+                <div class="stats-icon"><i class='bx bx-trending-up'></i></div>
+            </div>
+        </div>
+
+        <!-- Analytics and Logs Grid -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;" class="animated-fade-in">
+            
+            <!-- Dynamic Category Distribution Chart -->
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px; font-size: 1.25rem;"><i class='bx bx-pie-chart-alt-2' style="color: var(--primary);"></i> Produce Stock Distribution</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted-dark); margin-bottom: 25px;">Listing count ratios split by major category definitions.</p>
+                
+                <div class="bar-chart">
+                    <!-- Seeds Bar -->
+                    <div class="chart-bar-wrapper">
+                        <div id="bar-seeds" class="chart-bar" data-value="0"></div>
+                        <div class="chart-label">Seeds</div>
+                    </div>
+                    <!-- Veg Bar -->
+                    <div class="chart-bar-wrapper">
+                        <div id="bar-vegetables" class="chart-bar" data-value="0"></div>
+                        <div class="chart-label">Vegetables</div>
+                    </div>
+                    <!-- Home Needs Bar -->
+                    <div class="chart-bar-wrapper">
+                        <div id="bar-home" class="chart-bar" data-value="0"></div>
+                        <div class="chart-label">Home Needs</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Listings Audit Logs -->
+            <div class="card" style="padding: 30px;">
+                <h3 style="margin-bottom: 20px; font-size: 1.25rem;"><i class='bx bx-list-ol' style="color: var(--secondary);"></i> Recent Listings Audit</h3>
+                
+                <div class="table-wrapper" style="border: none; box-shadow: none;">
+                    <table style="font-size: 0.85rem;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-light);">
+                                <th style="padding: 10px 15px;">ID</th>
+                                <th style="padding: 10px 15px;">Name</th>
+                                <th style="padding: 10px 15px;">Category</th>
+                                <th style="padding: 10px 15px;">Price</th>
+                                <th style="padding: 10px 15px;">Seller</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dashboard-listings-body">
+                            <!-- Dynamic rows will be injected by js/main.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class='bx bxs-leaf'></i> E-FARM<span>ING</span></h3>
+                <p>The premium online agricultural trade network connecting local, sustainable farming directly with modern commercial marketplaces.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="marketplace.html">Browse Marketplace</a></li>
+                    <li><a href="buyers.html">Buyers Directory</a></li>
+                    <li><a href="seller.html">Farmer Seller Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Contacts</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Rythu Bazar Road, Vizag AP</li>
+                    <li><i class='bx bxs-phone'></i> +91 891 917 6353</li>
+                    <li><i class='bx bxs-envelope'></i> support@e-farming.org</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 E-FARMING Corporation. Designed with premium visual excellence.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Interactivity Controller -->
+    <script src="js/main.js"></script>
+</body>
+</html>

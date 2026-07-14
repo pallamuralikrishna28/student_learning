@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-FARMING - Marketplace Catalog</title>
+    <!-- Boxicons for Modern Visual Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Premium Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Frosted Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bxs-leaf'></i> E-FARM<span>ING</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="marketplace.html" class="active">MARKETPLACE</a>
+                <a href="buyers.html">BUYERS</a>
+                <a href="seller.html">SELLER</a>
+                <a href="admin.html">ADMIN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <a href="seller.html" class="btn-nav-action">List Crops</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Marketplace Header banner -->
+    <section class="hero" style="min-height: 40vh; padding: 60px 30px;">
+        <div class="hero-content animated-fade-in" style="max-width: 800px;">
+            <span class="hero-badge"><i class='bx bx-shopping-bag'></i> Verified Quality</span>
+            <h1 style="font-size: 2.8rem; margin-bottom: 10px;">Agricultural <span>Marketplace</span></h1>
+            <p style="margin-bottom: 0;">Acquire hybrid seeds, fresh local vegetables, and home-needs directly from certified farmers with complete pricing transparency.</p>
+        </div>
+    </section>
+
+    <!-- Marketplace Main Area -->
+    <main class="section-container" style="padding-top: 40px;">
+        
+        <!-- Controls: Search & Category Tab filters -->
+        <div class="registry-controls" style="align-items: center; justify-content: space-between; margin-bottom: 40px;">
+            <!-- Category Tabs -->
+            <div class="marketplace-tabs" style="margin-bottom: 0;">
+                <button class="tab-btn active" data-category="all">All Catalog</button>
+                <button class="tab-btn" data-category="seeds">Seeds</button>
+                <button class="tab-btn" data-category="vegetables">Vegetables</button>
+                <button class="tab-btn" data-category="home-needs">Home Needs</button>
+            </div>
+            
+            <!-- Search bar -->
+            <div class="search-bar" style="max-width: 380px;">
+                <i class='bx bx-search'></i>
+                <input type="text" id="search-marketplace" placeholder="Search crops, seeds, or farmers...">
+            </div>
+        </div>
+
+        <!-- Dynamic Product Cards Grid -->
+        <div id="product-grid" class="card-grid">
+            <!-- Dynamic elements will be injected here by js/main.js -->
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class='bx bxs-leaf'></i> E-FARM<span>ING</span></h3>
+                <p>The premium online agricultural trade network connecting local, sustainable farming directly with modern commercial marketplaces.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="marketplace.html">Browse Marketplace</a></li>
+                    <li><a href="buyers.html">Buyers Directory</a></li>
+                    <li><a href="seller.html">Farmer Seller Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Contacts</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Rythu Bazar Road, Vizag AP</li>
+                    <li><i class='bx bxs-phone'></i> +91 891 917 6353</li>
+                    <li><i class='bx bxs-envelope'></i> support@e-farming.org</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 E-FARMING Corporation. Designed with premium visual excellence.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Interactivity Controller -->
+    <script src="js/main.js"></script>
+</body>
+</html>

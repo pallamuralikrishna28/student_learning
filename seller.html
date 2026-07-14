@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-FARMING - List Your Produce</title>
+    <!-- Boxicons for Modern Visual Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Premium Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Frosted Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">
+                <i class='bx bxs-leaf'></i> E-FARM<span>ING</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="marketplace.html">MARKETPLACE</a>
+                <a href="buyers.html">BUYERS</a>
+                <a href="seller.html" class="active">SELLER</a>
+                <a href="admin.html">ADMIN</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class='bx bx-moon'></i>
+                </button>
+                <a href="marketplace.html" class="btn-nav-action">Browse Crops</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Listing Form Container Section -->
+    <section class="form-section">
+        <div class="glass-form-wrapper animated-fade-in" style="max-width: 600px;">
+            <div class="form-title">
+                <div class="card-icon" style="margin: 0 auto 15px;"><i class='bx bx-plus-circle'></i></div>
+                <h2>List Your Produce</h2>
+                <p>Register your harvest in our active catalog and reach thousands of registered buyers.</p>
+            </div>
+            
+            <form id="seller-listing-form">
+                <!-- Row 1: Produce Name -->
+                <div class="form-group">
+                    <label for="produce-name">Produce / Crop Name</label>
+                    <div class="input-with-icon">
+                        <i class='bx bx-leaf'></i>
+                        <input type="text" id="produce-name" class="input-field" placeholder="e.g. Organic Sweet Potatoes" required>
+                    </div>
+                </div>
+
+                <!-- Row 2: Category & Price -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="produce-category">Category</label>
+                        <select id="produce-category" class="input-field" style="padding-left: 20px;" required>
+                            <option value="vegetables">Vegetables</option>
+                            <option value="seeds">Seeds</option>
+                            <option value="home-needs">Home Needs</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="produce-price">Price per Unit ($)</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-dollar'></i>
+                            <input type="number" step="0.01" id="produce-price" class="input-field" placeholder="e.g. 2.50" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3: Unit Type & Available Stock -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="produce-unit">Pricing Unit</label>
+                        <select id="produce-unit" class="input-field" style="padding-left: 20px;" required>
+                            <option value="kg">per kg</option>
+                            <option value="packet">per packet</option>
+                            <option value="bag">per bag</option>
+                            <option value="bottle">per bottle</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="produce-qty">Stock Available</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-list-ol'></i>
+                            <input type="number" id="produce-qty" class="input-field" placeholder="e.g. 500" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4: Farmer details -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="farmer-name">Farmer / Company Name</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-user'></i>
+                            <input type="text" id="farmer-name" class="input-field" placeholder="e.g. Anand Rythu" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="farmer-phone">Contact Number</label>
+                        <div class="input-with-icon">
+                            <i class='bx bx-phone'></i>
+                            <input type="tel" id="farmer-phone" class="input-field" placeholder="e.g. 9848022334" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Terms disclaimer -->
+                <p style="font-size: 0.8rem; color: var(--text-muted-dark); margin-bottom: 25px; text-align: center;">
+                    * By listing your produce, you confirm that crops are grown locally and satisfy organic safety compliance criteria.
+                </p>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--border-radius-md);"><i class='bx bx-paper-plane'></i> Publish Listing</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class='bx bxs-leaf'></i> E-FARM<span>ING</span></h3>
+                <p>The premium online agricultural trade network connecting local, sustainable farming directly with modern commercial marketplaces.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home Portal</a></li>
+                    <li><a href="marketplace.html">Browse Marketplace</a></li>
+                    <li><a href="buyers.html">Buyers Directory</a></li>
+                    <li><a href="seller.html">Farmer Seller Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Office Contacts</h4>
+                <ul>
+                    <li><i class='bx bxs-map'></i> Rythu Bazar Road, Vizag AP</li>
+                    <li><i class='bx bxs-phone'></i> +91 891 917 6353</li>
+                    <li><i class='bx bxs-envelope'></i> support@e-farming.org</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 E-FARMING Corporation. Designed with premium visual excellence.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Interactivity Controller -->
+    <script src="js/main.js"></script>
+</body>
+</html>
